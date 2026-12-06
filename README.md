@@ -104,3 +104,6 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
   <sub>Created with ❤️ by Bahattin Yunus</sub>
 </div>
 
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
